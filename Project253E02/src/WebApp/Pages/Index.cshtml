@@ -1,0 +1,21 @@
+
+@page
+
+@{
+ double baseRectangulo = 5;
+ double alturaRectangulo = 10;
+ double altura = 8; // Nueva dimensión para el volumen
+
+ double perimetro = Application.Figura253E02.Perimetro(baseRectangulo, alturaRectangulo);
+ double area = Application.Figura253E02.Area(baseRectangulo, alturaRectangulo);
+ double volumen = Application.Figura253E02.Volumen(area, altura); // Cálculo del volumen
+}
+DATOS RECTÁNGULO 
+El perímetro de un rectángulo de @(baseRectangulo)cm x @(alturaRectangulo)cm es @(perimetro)cm 
+<br/>
+El área de un rectángulo de @(baseRectangulo)cm x @(alturaRectangulo)cm es @(area)cm² 
+<br/>
+El volumen de un prisma rectangular de @(area)cm x @(altura)cm es @(volumen)cm³
+
+
+
